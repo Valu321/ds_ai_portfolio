@@ -1,0 +1,4 @@
+mkdocs
+mkdocs-material
+mkdocs-jupyter
+bleach>=5.0.0
